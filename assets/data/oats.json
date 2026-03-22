@@ -1,0 +1,44 @@
+{
+  "name": "Oats",
+  "description": "Oats are a whole grain rich in fiber and protein that support heart health, digestion, and stable energy levels.",
+  "category1": "🥗 Healthy Choice",
+  "category2": "🌾 Cereals & Grains",
+  "tags": ["Healthy", "High Fiber", "Heart Friendly", "Vegetarian"],
+  "pregnancySafe": true,
+  "bestTimeToEat": [
+    {"label": "Morning", "icon": "☀️", "color": "#F4A261"},
+    {"label": "Afternoon", "icon": "🌤️", "color": "#E76F51"},
+    {"label": "Evening", "icon": "🌙", "color": "#2A5C4E"},
+    {"label": "Night", "icon": "🌃", "color": "#264653"}
+  ],
+  "recommended": true,
+  "nutrition": [
+    {"title": "Calories", "value": "389 kcal", "icon": "🔥", "progress": 0.65, "color": "#F4A261"},
+    {"title": "Protein", "value": "16.9 g", "icon": "💪", "progress": 0.7, "color": "#2A5C4E"},
+    {"title": "Carbs", "value": "66.3 g", "icon": "🍚", "progress": 0.6, "color": "#E76F51"},
+    {"title": "Fiber", "value": "10.6 g", "icon": "🌾", "progress": 0.8, "color": "#2A9D8F"},
+    {"title": "Fat", "value": "6.9 g", "icon": "🧈", "progress": 0.4, "color": "#E9C46A"},
+    {"title": "Sugar", "value": "0.9 g", "icon": "🍬", "progress": 0.1, "color": "#F4A261"},
+    {"title": "Potassium", "value": "429 mg", "icon": "🍌", "progress": 0.5, "color": "#2A5C4E"},
+    {"title": "Calcium", "value": "54 mg", "icon": "🥛", "progress": 0.3, "color": "#E76F51"},
+    {"title": "Sodium", "value": "54 mg", "icon": "🧂", "progress": 0.2, "color": "#264653"}
+  ],
+  "allergens": ["Gluten (possible cross-contamination)"],
+  "minerals": [
+    {"label": "Calcium", "value": "54 mg", "icon": "🌸", "color": "#2A5C4E"},
+    {"label": "Potassium", "value": "429 mg", "icon": "⚡", "color": "#E76F51"},
+    {"label": "Sodium", "value": "0 mg", "icon": "🧂", "color": "#264653"}
+  ],
+  "healthBenefits": [
+    {"text": "Improves digestion", "icon": "😊", "color": "#F4A261"},
+    {"text": "Supports heart health", "icon": "❤️", "color": "#E76F51"},
+    {"text": "Provides long lasting energy", "icon": "⚡", "color": "#2A5C4E"},
+    {"text": "Helps control blood sugar", "icon": "🩺", "color": "#2A9D8F"}
+  ],
+  "servingIdeas": [
+    "Oats + Milk + Fruits",
+    "Oats + Honey + Nuts",
+    "Oats Smoothie",
+    "Chocolate Oats Bowl"
+  ]
+}

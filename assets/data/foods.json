@@ -1,0 +1,424 @@
+{
+  "foods": [
+    {
+      "name": "Apple",
+      "description": "Apples are rich in fiber and vitamin C. They support heart health and may aid weight loss.",
+      "imageUrl": "https://images.unsplash.com/photo-1567306226416-28f0efdc88ce?ixlib=rb-4.0.3&auto=format&fit=crop&w=1650&q=80",
+      "category1": "🍎 Fresh Fruits",
+      "category2": "🥗 Healthy Choice",
+      "tags": ["High Fiber", "Vitamin C", "Low Calorie"],
+      "pregnancySafe": true,
+      "bestTimeToEat": [
+        {"label": "Morning", "icon": "☀️", "color": "#F4A261"},
+        {"label": "Afternoon", "icon": "🌤️", "color": "#E76F51"}
+      ],
+      "recommended": true,
+      "nutrition": [
+        {"title": "Calories", "value": "52 kcal", "icon": "🔥", "progress": 0.3, "color": "#F4A261"},
+        {"title": "Protein", "value": "0.3 g", "icon": "💪", "progress": 0.1, "color": "#2A5C4E"},
+        {"title": "Carbs", "value": "14 g", "icon": "🍚", "progress": 0.4, "color": "#E76F51"},
+        {"title": "Fiber", "value": "2.4 g", "icon": "🌾", "progress": 0.6, "color": "#2A9D8F"},
+        {"title": "Fat", "value": "0.2 g", "icon": "🧈", "progress": 0.05, "color": "#E9C46A"},
+        {"title": "Sugar", "value": "10 g", "icon": "🍬", "progress": 0.3, "color": "#F4A261"},
+        {"title": "Potassium", "value": "107 mg", "icon": "🍌", "progress": 0.2, "color": "#2A5C4E"},
+        {"title": "Calcium", "value": "6 mg", "icon": "🥛", "progress": 0.05, "color": "#E76F51"},
+        {"title": "Sodium", "value": "1 mg", "icon": "🧂", "progress": 0.01, "color": "#264653"}
+      ],
+      "allergens": ["None typically"],
+      "minerals": [
+        {"label": "Calcium", "value": "6 mg", "icon": "🌸", "color": "#2A5C4E"},
+        {"label": "Potassium", "value": "107 mg", "icon": "⚡", "color": "#E76F51"},
+        {"label": "Sodium", "value": "1 mg", "icon": "🧂", "color": "#264653"}
+      ],
+      "healthBenefits": [
+        {"text": "Promotes heart health", "icon": "❤️", "color": "#F4A261"},
+        {"text": "Aids digestion", "icon": "🌿", "color": "#E76F51"},
+        {"text": "May reduce diabetes risk", "icon": "🩺", "color": "#2A5C4E"}
+      ],
+      "servingIdeas": [
+        "Fresh apple slices",
+        "Apple pie",
+        "Apple sauce",
+        "Apple & peanut butter"
+      ]
+    },
+    {
+      "name": "Banana",
+      "description": "Bananas are a great source of potassium and vitamin B6. They provide quick energy and support muscle function.",
+      "imageUrl": "https://images.unsplash.com/photo-1571771894821-ce9b6c11b08e?ixlib=rb-4.0.3&auto=format&fit=crop&w=1650&q=80",
+      "category1": "🍌 Fresh Fruits",
+      "category2": "🥗 Healthy Choice",
+      "tags": ["High Potassium", "Energy Booster", "Natural Sweetness"],
+      "pregnancySafe": true,
+      "bestTimeToEat": [
+        {"label": "Morning", "icon": "☀️", "color": "#F4A261"},
+        {"label": "Pre-Workout", "icon": "🏋️", "color": "#2A5C4E"}
+      ],
+      "recommended": true,
+      "nutrition": [
+        {"title": "Calories", "value": "89 kcal", "icon": "🔥", "progress": 0.4, "color": "#F4A261"},
+        {"title": "Protein", "value": "1.1 g", "icon": "💪", "progress": 0.2, "color": "#2A5C4E"},
+        {"title": "Carbs", "value": "23 g", "icon": "🍚", "progress": 0.6, "color": "#E76F51"},
+        {"title": "Fiber", "value": "2.6 g", "icon": "🌾", "progress": 0.7, "color": "#2A9D8F"},
+        {"title": "Fat", "value": "0.3 g", "icon": "🧈", "progress": 0.1, "color": "#E9C46A"},
+        {"title": "Sugar", "value": "12 g", "icon": "🍬", "progress": 0.4, "color": "#F4A261"},
+        {"title": "Potassium", "value": "358 mg", "icon": "🍌", "progress": 0.7, "color": "#2A5C4E"},
+        {"title": "Calcium", "value": "5 mg", "icon": "🥛", "progress": 0.05, "color": "#E76F51"},
+        {"title": "Sodium", "value": "1 mg", "icon": "🧂", "progress": 0.01, "color": "#264653"}
+      ],
+      "allergens": ["None typically"],
+      "minerals": [
+        {"label": "Calcium", "value": "5 mg", "icon": "🌸", "color": "#2A5C4E"},
+        {"label": "Potassium", "value": "358 mg", "icon": "⚡", "color": "#E76F51"},
+        {"label": "Sodium", "value": "1 mg", "icon": "🧂", "color": "#264653"}
+      ],
+      "healthBenefits": [
+        {"text": "Supports muscle function", "icon": "💪", "color": "#F4A261"},
+        {"text": "Helps regulate blood pressure", "icon": "❤️", "color": "#E76F51"},
+        {"text": "Provides sustained energy", "icon": "⚡", "color": "#2A5C4E"}
+      ],
+      "servingIdeas": [
+        "Banana smoothie",
+        "Banana pancakes",
+        "Peanut butter banana toast",
+        "Frozen banana bites"
+      ]
+    },
+    {
+      "name": "Orange",
+      "description": "Oranges are packed with vitamin C, antioxidants, and fiber. They boost immunity and promote healthy skin.",
+      "imageUrl": "https://images.unsplash.com/photo-1547514701-42782101795e?ixlib=rb-4.0.3&auto=format&fit=crop&w=1650&q=80",
+      "category1": "🍊 Citrus Fruits",
+      "category2": "🥗 Healthy Choice",
+      "tags": ["Vitamin C", "Antioxidants", "Immune Support"],
+      "pregnancySafe": true,
+      "bestTimeToEat": [
+        {"label": "Morning", "icon": "☀️", "color": "#F4A261"},
+        {"label": "Afternoon", "icon": "🌤️", "color": "#E76F51"}
+      ],
+      "recommended": true,
+      "nutrition": [
+        {"title": "Calories", "value": "47 kcal", "icon": "🔥", "progress": 0.25, "color": "#F4A261"},
+        {"title": "Protein", "value": "0.9 g", "icon": "💪", "progress": 0.15, "color": "#2A5C4E"},
+        {"title": "Carbs", "value": "12 g", "icon": "🍚", "progress": 0.35, "color": "#E76F51"},
+        {"title": "Fiber", "value": "2.4 g", "icon": "🌾", "progress": 0.6, "color": "#2A9D8F"},
+        {"title": "Fat", "value": "0.1 g", "icon": "🧈", "progress": 0.02, "color": "#E9C46A"},
+        {"title": "Sugar", "value": "9 g", "icon": "🍬", "progress": 0.25, "color": "#F4A261"},
+        {"title": "Potassium", "value": "181 mg", "icon": "🍌", "progress": 0.35, "color": "#2A5C4E"},
+        {"title": "Calcium", "value": "40 mg", "icon": "🥛", "progress": 0.2, "color": "#E76F51"},
+        {"title": "Sodium", "value": "0 mg", "icon": "🧂", "progress": 0.0, "color": "#264653"}
+      ],
+      "allergens": ["None typically"],
+      "minerals": [
+        {"label": "Calcium", "value": "40 mg", "icon": "🌸", "color": "#2A5C4E"},
+        {"label": "Potassium", "value": "181 mg", "icon": "⚡", "color": "#E76F51"},
+        {"label": "Sodium", "value": "0 mg", "icon": "🧂", "color": "#264653"}
+      ],
+      "healthBenefits": [
+        {"text": "Boosts immune system", "icon": "🛡️", "color": "#F4A261"},
+        {"text": "Promotes healthy skin", "icon": "✨", "color": "#E76F51"},
+        {"text": "Rich in antioxidants", "icon": "🌿", "color": "#2A5C4E"}
+      ],
+      "servingIdeas": [
+        "Fresh orange slices",
+        "Orange juice",
+        "Orange zest in salads",
+        "Orange smoothie"
+      ]
+    },
+    {
+      "name": "Strawberry",
+      "description": "Strawberries are low in calories but high in vitamin C, manganese, and antioxidants. They support heart health and reduce inflammation.",
+      "imageUrl": "https://images.unsplash.com/photo-1464965911861-746a04b4bca6?ixlib=rb-4.0.3&auto=format&fit=crop&w=1650&q=80",
+      "category1": "🍓 Berries",
+      "category2": "🥗 Healthy Choice",
+      "tags": ["Vitamin C", "Antioxidants", "Low Calorie"],
+      "pregnancySafe": true,
+      "bestTimeToEat": [
+        {"label": "Morning", "icon": "☀️", "color": "#F4A261"},
+        {"label": "Snack", "icon": "🍽️", "color": "#2A5C4E"}
+      ],
+      "recommended": true,
+      "nutrition": [
+        {"title": "Calories", "value": "32 kcal", "icon": "🔥", "progress": 0.2, "color": "#F4A261"},
+        {"title": "Protein", "value": "0.7 g", "icon": "💪", "progress": 0.1, "color": "#2A5C4E"},
+        {"title": "Carbs", "value": "7.7 g", "icon": "🍚", "progress": 0.25, "color": "#E76F51"},
+        {"title": "Fiber", "value": "2 g", "icon": "🌾", "progress": 0.5, "color": "#2A9D8F"},
+        {"title": "Fat", "value": "0.3 g", "icon": "🧈", "progress": 0.1, "color": "#E9C46A"},
+        {"title": "Sugar", "value": "4.9 g", "icon": "🍬", "progress": 0.15, "color": "#F4A261"},
+        {"title": "Potassium", "value": "153 mg", "icon": "🍌", "progress": 0.3, "color": "#2A5C4E"},
+        {"title": "Calcium", "value": "16 mg", "icon": "🥛", "progress": 0.1, "color": "#E76F51"},
+        {"title": "Sodium", "value": "1 mg", "icon": "🧂", "progress": 0.01, "color": "#264653"}
+      ],
+      "allergens": ["None typically"],
+      "minerals": [
+        {"label": "Calcium", "value": "16 mg", "icon": "🌸", "color": "#2A5C4E"},
+        {"label": "Potassium", "value": "153 mg", "icon": "⚡", "color": "#E76F51"},
+        {"label": "Sodium", "value": "1 mg", "icon": "🧂", "color": "#264653"}
+      ],
+      "healthBenefits": [
+        {"text": "Heart healthy", "icon": "❤️", "color": "#F4A261"},
+        {"text": "Anti-inflammatory", "icon": "🔥", "color": "#E76F51"},
+        {"text": "Boosts brain function", "icon": "🧠", "color": "#2A5C4E"}
+      ],
+      "servingIdeas": [
+        "Fresh strawberries",
+        "Strawberry yogurt parfait",
+        "Strawberry smoothie",
+        "Chocolate-covered strawberries"
+      ]
+    },
+    {
+      "name": "Blueberry",
+      "description": "Blueberries are rich in antioxidants, vitamin C, and fiber. They are known for improving memory and reducing oxidative stress.",
+      "imageUrl": "https://images.unsplash.com/photo-1498557850523-fd3d118b962e?ixlib=rb-4.0.3&auto=format&fit=crop&w=1650&q=80",
+      "category1": "🫐 Berries",
+      "category2": "🥗 Healthy Choice",
+      "tags": ["Antioxidants", "Brain Health", "Low Calorie"],
+      "pregnancySafe": true,
+      "bestTimeToEat": [
+        {"label": "Morning", "icon": "☀️", "color": "#F4A261"},
+        {"label": "Snack", "icon": "🍽️", "color": "#2A5C4E"}
+      ],
+      "recommended": true,
+      "nutrition": [
+        {"title": "Calories", "value": "57 kcal", "icon": "🔥", "progress": 0.3, "color": "#F4A261"},
+        {"title": "Protein", "value": "0.7 g", "icon": "💪", "progress": 0.1, "color": "#2A5C4E"},
+        {"title": "Carbs", "value": "14 g", "icon": "🍚", "progress": 0.4, "color": "#E76F51"},
+        {"title": "Fiber", "value": "2.4 g", "icon": "🌾", "progress": 0.6, "color": "#2A9D8F"},
+        {"title": "Fat", "value": "0.3 g", "icon": "🧈", "progress": 0.1, "color": "#E9C46A"},
+        {"title": "Sugar", "value": "10 g", "icon": "🍬", "progress": 0.3, "color": "#F4A261"},
+        {"title": "Potassium", "value": "77 mg", "icon": "🍌", "progress": 0.15, "color": "#2A5C4E"},
+        {"title": "Calcium", "value": "6 mg", "icon": "🥛", "progress": 0.05, "color": "#E76F51"},
+        {"title": "Sodium", "value": "1 mg", "icon": "🧂", "progress": 0.01, "color": "#264653"}
+      ],
+      "allergens": ["None typically"],
+      "minerals": [
+        {"label": "Calcium", "value": "6 mg", "icon": "🌸", "color": "#2A5C4E"},
+        {"label": "Potassium", "value": "77 mg", "icon": "⚡", "color": "#E76F51"},
+        {"label": "Sodium", "value": "1 mg", "icon": "🧂", "color": "#264653"}
+      ],
+      "healthBenefits": [
+        {"text": "Improves memory", "icon": "🧠", "color": "#F4A261"},
+        {"text": "Rich in antioxidants", "icon": "🛡️", "color": "#E76F51"},
+        {"text": "Supports heart health", "icon": "❤️", "color": "#2A5C4E"}
+      ],
+      "servingIdeas": [
+        "Fresh blueberries",
+        "Blueberry muffins",
+        "Blueberry smoothie",
+        "Oatmeal with blueberries"
+      ]
+    },
+    {
+      "name": "Mango",
+      "description": "Mangoes are a tropical fruit rich in vitamin A, vitamin C, and fiber. They support eye health and digestion.",
+      "imageUrl": "https://images.unsplash.com/photo-1553279768-865429fa0078?ixlib=rb-4.0.3&auto=format&fit=crop&w=1650&q=80",
+      "category1": "🥭 Tropical Fruits",
+      "category2": "🥗 Healthy Choice",
+      "tags": ["Vitamin A", "Vitamin C", "Sweet"],
+      "pregnancySafe": true,
+      "bestTimeToEat": [
+        {"label": "Afternoon", "icon": "🌤️", "color": "#E76F51"},
+        {"label": "Snack", "icon": "🍽️", "color": "#2A5C4E"}
+      ],
+      "recommended": true,
+      "nutrition": [
+        {"title": "Calories", "value": "60 kcal", "icon": "🔥", "progress": 0.3, "color": "#F4A261"},
+        {"title": "Protein", "value": "0.8 g", "icon": "💪", "progress": 0.1, "color": "#2A5C4E"},
+        {"title": "Carbs", "value": "15 g", "icon": "🍚", "progress": 0.45, "color": "#E76F51"},
+        {"title": "Fiber", "value": "1.6 g", "icon": "🌾", "progress": 0.4, "color": "#2A9D8F"},
+        {"title": "Fat", "value": "0.4 g", "icon": "🧈", "progress": 0.1, "color": "#E9C46A"},
+        {"title": "Sugar", "value": "14 g", "icon": "🍬", "progress": 0.45, "color": "#F4A261"},
+        {"title": "Potassium", "value": "168 mg", "icon": "🍌", "progress": 0.3, "color": "#2A5C4E"},
+        {"title": "Calcium", "value": "11 mg", "icon": "🥛", "progress": 0.1, "color": "#E76F51"},
+        {"title": "Sodium", "value": "1 mg", "icon": "🧂", "progress": 0.01, "color": "#264653"}
+      ],
+      "allergens": ["None typically"],
+      "minerals": [
+        {"label": "Calcium", "value": "11 mg", "icon": "🌸", "color": "#2A5C4E"},
+        {"label": "Potassium", "value": "168 mg", "icon": "⚡", "color": "#E76F51"},
+        {"label": "Sodium", "value": "1 mg", "icon": "🧂", "color": "#264653"}
+      ],
+      "healthBenefits": [
+        {"text": "Good for eyesight", "icon": "👁️", "color": "#F4A261"},
+        {"text": "Boosts immunity", "icon": "🛡️", "color": "#E76F51"},
+        {"text": "Aids digestion", "icon": "🌿", "color": "#2A5C4E"}
+      ],
+      "servingIdeas": [
+        "Fresh mango slices",
+        "Mango smoothie",
+        "Mango salsa",
+        "Mango sticky rice"
+      ]
+    },
+    {
+      "name": "Pineapple",
+      "description": "Pineapple contains bromelain, an enzyme that aids digestion. It's also rich in vitamin C and manganese.",
+      "imageUrl": "https://images.unsplash.com/photo-1550258987-190a2d41a8ba?ixlib=rb-4.0.3&auto=format&fit=crop&w=1650&q=80",
+      "category1": "🍍 Tropical Fruits",
+      "category2": "🥗 Healthy Choice",
+      "tags": ["Bromelain", "Vitamin C", "Digestive Aid"],
+      "pregnancySafe": true,
+      "bestTimeToEat": [
+        {"label": "Afternoon", "icon": "🌤️", "color": "#E76F51"},
+        {"label": "Post-Meal", "icon": "🍽️", "color": "#2A5C4E"}
+      ],
+      "recommended": true,
+      "nutrition": [
+        {"title": "Calories", "value": "50 kcal", "icon": "🔥", "progress": 0.25, "color": "#F4A261"},
+        {"title": "Protein", "value": "0.5 g", "icon": "💪", "progress": 0.1, "color": "#2A5C4E"},
+        {"title": "Carbs", "value": "13 g", "icon": "🍚", "progress": 0.4, "color": "#E76F51"},
+        {"title": "Fiber", "value": "1.4 g", "icon": "🌾", "progress": 0.35, "color": "#2A9D8F"},
+        {"title": "Fat", "value": "0.1 g", "icon": "🧈", "progress": 0.02, "color": "#E9C46A"},
+        {"title": "Sugar", "value": "10 g", "icon": "🍬", "progress": 0.3, "color": "#F4A261"},
+        {"title": "Potassium", "value": "109 mg", "icon": "🍌", "progress": 0.2, "color": "#2A5C4E"},
+        {"title": "Calcium", "value": "13 mg", "icon": "🥛", "progress": 0.1, "color": "#E76F51"},
+        {"title": "Sodium", "value": "1 mg", "icon": "🧂", "progress": 0.01, "color": "#264653"}
+      ],
+      "allergens": ["None typically"],
+      "minerals": [
+        {"label": "Calcium", "value": "13 mg", "icon": "🌸", "color": "#2A5C4E"},
+        {"label": "Potassium", "value": "109 mg", "icon": "⚡", "color": "#E76F51"},
+        {"label": "Sodium", "value": "1 mg", "icon": "🧂", "color": "#264653"}
+      ],
+      "healthBenefits": [
+        {"text": "Aids digestion", "icon": "🌿", "color": "#F4A261"},
+        {"text": "Anti-inflammatory", "icon": "🔥", "color": "#E76F51"},
+        {"text": "Boosts immunity", "icon": "🛡️", "color": "#2A5C4E"}
+      ],
+      "servingIdeas": [
+        "Fresh pineapple chunks",
+        "Pineapple smoothie",
+        "Grilled pineapple",
+        "Pineapple salsa"
+      ]
+    },
+    {
+      "name": "Watermelon",
+      "description": "Watermelon is hydrating and low in calories. It contains lycopene, which may reduce the risk of certain cancers.",
+      "imageUrl": "https://images.unsplash.com/photo-1563114775-1c7c2e8e7b6f?ixlib=rb-4.0.3&auto=format&fit=crop&w=1650&q=80",
+      "category1": "🍉 Melons",
+      "category2": "🥗 Healthy Choice",
+      "tags": ["Hydrating", "Low Calorie", "Lycopene"],
+      "pregnancySafe": true,
+      "bestTimeToEat": [
+        {"label": "Afternoon", "icon": "🌤️", "color": "#E76F51"},
+        {"label": "Post-Workout", "icon": "🏋️", "color": "#2A5C4E"}
+      ],
+      "recommended": true,
+      "nutrition": [
+        {"title": "Calories", "value": "30 kcal", "icon": "🔥", "progress": 0.15, "color": "#F4A261"},
+        {"title": "Protein", "value": "0.6 g", "icon": "💪", "progress": 0.1, "color": "#2A5C4E"},
+        {"title": "Carbs", "value": "8 g", "icon": "🍚", "progress": 0.25, "color": "#E76F51"},
+        {"title": "Fiber", "value": "0.4 g", "icon": "🌾", "progress": 0.1, "color": "#2A9D8F"},
+        {"title": "Fat", "value": "0.2 g", "icon": "🧈", "progress": 0.05, "color": "#E9C46A"},
+        {"title": "Sugar", "value": "6 g", "icon": "🍬", "progress": 0.2, "color": "#F4A261"},
+        {"title": "Potassium", "value": "112 mg", "icon": "🍌", "progress": 0.2, "color": "#2A5C4E"},
+        {"title": "Calcium", "value": "7 mg", "icon": "🥛", "progress": 0.05, "color": "#E76F51"},
+        {"title": "Sodium", "value": "1 mg", "icon": "🧂", "progress": 0.01, "color": "#264653"}
+      ],
+      "allergens": ["None typically"],
+      "minerals": [
+        {"label": "Calcium", "value": "7 mg", "icon": "🌸", "color": "#2A5C4E"},
+        {"label": "Potassium", "value": "112 mg", "icon": "⚡", "color": "#E76F51"},
+        {"label": "Sodium", "value": "1 mg", "icon": "🧂", "color": "#264653"}
+      ],
+      "healthBenefits": [
+        {"text": "Hydrates the body", "icon": "💧", "color": "#F4A261"},
+        {"text": "Rich in lycopene", "icon": "🍅", "color": "#E76F51"},
+        {"text": "Supports heart health", "icon": "❤️", "color": "#2A5C4E"}
+      ],
+      "servingIdeas": [
+        "Fresh watermelon slices",
+        "Watermelon juice",
+        "Watermelon salad",
+        "Frozen watermelon pops"
+      ]
+    },
+    {
+      "name": "Grapes",
+      "description": "Grapes are rich in antioxidants like resveratrol. They support heart health and may improve brain function.",
+      "imageUrl": "https://images.unsplash.com/photo-1537640538966-79f369143f8f?ixlib=rb-4.0.3&auto=format&fit=crop&w=1650&q=80",
+      "category1": "🍇 Berries",
+      "category2": "🥗 Healthy Choice",
+      "tags": ["Antioxidants", "Resveratrol", "Heart Health"],
+      "pregnancySafe": true,
+      "bestTimeToEat": [
+        {"label": "Morning", "icon": "☀️", "color": "#F4A261"},
+        {"label": "Snack", "icon": "🍽️", "color": "#2A5C4E"}
+      ],
+      "recommended": true,
+      "nutrition": [
+        {"title": "Calories", "value": "69 kcal", "icon": "🔥", "progress": 0.35, "color": "#F4A261"},
+        {"title": "Protein", "value": "0.7 g", "icon": "💪", "progress": 0.1, "color": "#2A5C4E"},
+        {"title": "Carbs", "value": "18 g", "icon": "🍚", "progress": 0.5, "color": "#E76F51"},
+        {"title": "Fiber", "value": "0.9 g", "icon": "🌾", "progress": 0.2, "color": "#2A9D8F"},
+        {"title": "Fat", "value": "0.2 g", "icon": "🧈", "progress": 0.05, "color": "#E9C46A"},
+        {"title": "Sugar", "value": "16 g", "icon": "🍬", "progress": 0.5, "color": "#F4A261"},
+        {"title": "Potassium", "value": "191 mg", "icon": "🍌", "progress": 0.35, "color": "#2A5C4E"},
+        {"title": "Calcium", "value": "10 mg", "icon": "🥛", "progress": 0.1, "color": "#E76F51"},
+        {"title": "Sodium", "value": "2 mg", "icon": "🧂", "progress": 0.02, "color": "#264653"}
+      ],
+      "allergens": ["None typically"],
+      "minerals": [
+        {"label": "Calcium", "value": "10 mg", "icon": "🌸", "color": "#2A5C4E"},
+        {"label": "Potassium", "value": "191 mg", "icon": "⚡", "color": "#E76F51"},
+        {"label": "Sodium", "value": "2 mg", "icon": "🧂", "color": "#264653"}
+      ],
+      "healthBenefits": [
+        {"text": "Heart protective", "icon": "❤️", "color": "#F4A261"},
+        {"text": "Rich in antioxidants", "icon": "🛡️", "color": "#E76F51"},
+        {"text": "May improve memory", "icon": "🧠", "color": "#2A5C4E"}
+      ],
+      "servingIdeas": [
+        "Fresh grapes",
+        "Frozen grapes",
+        "Grape juice",
+        "Grape salad"
+      ]
+    },
+    {
+      "name": "Kiwi",
+      "description": "Kiwi is packed with vitamin C, vitamin K, and fiber. It supports immune function and digestion.",
+      "imageUrl": "https://images.unsplash.com/photo-1585059895524-72359e06133c?ixlib=rb-4.0.3&auto=format&fit=crop&w=1650&q=80",
+      "category1": "🥝 Tropical Fruits",
+      "category2": "🥗 Healthy Choice",
+      "tags": ["Vitamin C", "Fiber", "Digestive Health"],
+      "pregnancySafe": true,
+      "bestTimeToEat": [
+        {"label": "Morning", "icon": "☀️", "color": "#F4A261"},
+        {"label": "Snack", "icon": "🍽️", "color": "#2A5C4E"}
+      ],
+      "recommended": true,
+      "nutrition": [
+        {"title": "Calories", "value": "61 kcal", "icon": "🔥", "progress": 0.3, "color": "#F4A261"},
+        {"title": "Protein", "value": "1.1 g", "icon": "💪", "progress": 0.2, "color": "#2A5C4E"},
+        {"title": "Carbs", "value": "15 g", "icon": "🍚", "progress": 0.45, "color": "#E76F51"},
+        {"title": "Fiber", "value": "3 g", "icon": "🌾", "progress": 0.75, "color": "#2A9D8F"},
+        {"title": "Fat", "value": "0.5 g", "icon": "🧈", "progress": 0.1, "color": "#E9C46A"},
+        {"title": "Sugar", "value": "9 g", "icon": "🍬", "progress": 0.3, "color": "#F4A261"},
+        {"title": "Potassium", "value": "312 mg", "icon": "🍌", "progress": 0.6, "color": "#2A5C4E"},
+        {"title": "Calcium", "value": "34 mg", "icon": "🥛", "progress": 0.2, "color": "#E76F51"},
+        {"title": "Sodium", "value": "3 mg", "icon": "🧂", "progress": 0.03, "color": "#264653"}
+      ],
+      "allergens": ["None typically"],
+      "minerals": [
+        {"label": "Calcium", "value": "34 mg", "icon": "🌸", "color": "#2A5C4E"},
+        {"label": "Potassium", "value": "312 mg", "icon": "⚡", "color": "#E76F51"},
+        {"label": "Sodium", "value": "3 mg", "icon": "🧂", "color": "#264653"}
+      ],
+      "healthBenefits": [
+        {"text": "Boosts immunity", "icon": "🛡️", "color": "#F4A261"},
+        {"text": "Aids digestion", "icon": "🌿", "color": "#E76F51"},
+        {"text": "Supports respiratory health", "icon": "🌬️", "color": "#2A5C4E"}
+      ],
+      "servingIdeas": [
+        "Fresh kiwi slices",
+        "Kiwi smoothie",
+        "Fruit salad",
+        "Kiwi yogurt"
+      ]
+    }
+  ]
+}
